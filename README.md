@@ -61,7 +61,9 @@ else:
 s.close()
 ```
 ## OUTPUT
+
 <img width="500" height="146" alt="Screenshot 2026-12-01 134522" src="https://github.com/user-attachments/assets/abdef364-e341-4aab-8b87-4067e5aae358" />
+
 
 
 <img width="583" height="343" alt="Screenshot 2026-12-01 134529" src="https://github.com/user-attachments/assets/2435bdda-5d49-4944-8eee-9205350087ed" />
